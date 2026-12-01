@@ -2,13 +2,16 @@
 
 `chronon` is a testable time package.
 
-[![Build Status](https://github.com/xmidt-org/chronon/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/chronon/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/chronon/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/chronon?branch=main)
-[![Go Report Card](https://goreportcard.com/badge/github.com/xmidt-org/chronon)](https://goreportcard.com/report/github.com/xmidt-org/chronon)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=xmidt-org_chronon&metric=alert_status)](https://sonarcloud.io/dashboard?id=xmidt-org_chronon)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/chronon/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/chronon.svg)](CHANGELOG.md)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/chronon)](https://pkg.go.dev/github.com/xmidt-org/chronon)
+[![Build Status](https://github.com/rdkcentral/chronon/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/chronon/actions/workflows/ci.yml)
+[![Go Report Card](https://goreportcard.com/badge/github.com/rdkcentral/chronon)](https://goreportcard.com/report/github.com/rdkcentral/chronon)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/chronon/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/chronon.svg)](https://github.com/rdkcentral/chronon/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/chronon)](https://pkg.go.dev/github.com/rdkcentral/chronon)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/chronon](https://github.com/xmidt-org/chronon).
+> The Go module path is now `github.com/rdkcentral/chronon`. To migrate, change
+> imports of `github.com/xmidt-org/chronon` to `github.com/rdkcentral/chronon`.
 
 ## Table of Contents
 
@@ -29,7 +32,7 @@ By participating, you agree to this Code.
 ## Install
 
 ```
-go get -u github.com/xmidt-org/chronon
+go get -u github.com/rdkcentral/chronon
 ```
 
 ## Contributing
