@@ -1,4 +1,4 @@
-module github.com/xmidt-org/chronon
+module github.com/rdkcentral/chronon
 
 go 1.22
 
